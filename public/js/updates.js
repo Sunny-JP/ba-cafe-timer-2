@@ -1,4 +1,5 @@
 export const UPDATE_LOGS = [
+  { id: "20261217", date: "2026-12-17", content: { ja: "新規追加: シミコ（マジカル）" } },
   {
     id: "20261127",
     date: "2026-11-27",
